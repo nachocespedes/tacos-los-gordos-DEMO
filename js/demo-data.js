@@ -36,8 +36,8 @@ export default {
    "is_available": 1,
    "image_url": "/img/menu/taco.webp",
    "sort_order": 1,
-   "created_at": "2026-12-04T02:35:36.676Z",
-   "updated_at": "2026-12-04T02:35:36.676Z"
+   "created_at": "2026-12-04T02:50:07.522Z",
+   "updated_at": "2026-12-04T02:50:07.522Z"
   },
   {
    "id": 2,
@@ -51,8 +51,8 @@ export default {
    "is_available": 1,
    "image_url": null,
    "sort_order": 2,
-   "created_at": "2026-12-04T02:35:36.677Z",
-   "updated_at": "2026-12-04T02:35:36.677Z"
+   "created_at": "2026-12-04T02:50:07.522Z",
+   "updated_at": "2026-12-04T02:50:07.522Z"
   },
   {
    "id": 3,
@@ -66,8 +66,8 @@ export default {
    "is_available": 1,
    "image_url": "/img/menu/mulita.webp",
    "sort_order": 3,
-   "created_at": "2026-12-04T02:35:36.677Z",
-   "updated_at": "2026-12-04T02:35:36.677Z"
+   "created_at": "2026-12-04T02:50:07.522Z",
+   "updated_at": "2026-12-04T02:50:07.522Z"
   },
   {
    "id": 4,
@@ -81,8 +81,8 @@ export default {
    "is_available": 1,
    "image_url": null,
    "sort_order": 4,
-   "created_at": "2026-12-04T02:35:36.677Z",
-   "updated_at": "2026-12-04T02:35:36.677Z"
+   "created_at": "2026-12-04T02:50:07.522Z",
+   "updated_at": "2026-12-04T02:50:07.522Z"
   },
   {
    "id": 5,
@@ -96,8 +96,8 @@ export default {
    "is_available": 1,
    "image_url": null,
    "sort_order": 5,
-   "created_at": "2026-12-04T02:35:36.677Z",
-   "updated_at": "2026-12-04T02:35:36.677Z"
+   "created_at": "2026-12-04T02:50:07.522Z",
+   "updated_at": "2026-12-04T02:50:07.522Z"
   },
   {
    "id": 6,
@@ -111,8 +111,8 @@ export default {
    "is_available": 1,
    "image_url": null,
    "sort_order": 6,
-   "created_at": "2026-12-04T02:35:36.677Z",
-   "updated_at": "2026-12-04T02:35:36.677Z"
+   "created_at": "2026-12-04T02:50:07.522Z",
+   "updated_at": "2026-12-04T02:50:07.522Z"
   },
   {
    "id": 7,
@@ -126,8 +126,8 @@ export default {
    "is_available": 1,
    "image_url": "/img/menu/burrito.webp",
    "sort_order": 7,
-   "created_at": "2026-12-04T02:35:36.677Z",
-   "updated_at": "2026-12-04T02:35:36.677Z"
+   "created_at": "2026-12-04T02:50:07.522Z",
+   "updated_at": "2026-12-04T02:50:07.522Z"
   },
   {
    "id": 8,
@@ -141,8 +141,8 @@ export default {
    "is_available": 1,
    "image_url": null,
    "sort_order": 8,
-   "created_at": "2026-12-04T02:35:36.677Z",
-   "updated_at": "2026-12-04T02:35:36.677Z"
+   "created_at": "2026-12-04T02:50:07.522Z",
+   "updated_at": "2026-12-04T02:50:07.522Z"
   },
   {
    "id": 9,
@@ -156,8 +156,8 @@ export default {
    "is_available": 1,
    "image_url": "/img/menu/quesabirria.webp",
    "sort_order": 9,
-   "created_at": "2026-12-04T02:35:36.677Z",
-   "updated_at": "2026-12-04T02:35:36.677Z"
+   "created_at": "2026-12-04T02:50:07.522Z",
+   "updated_at": "2026-12-04T02:50:07.522Z"
   },
   {
    "id": 10,
@@ -171,8 +171,8 @@ export default {
    "is_available": 1,
    "image_url": null,
    "sort_order": 10,
-   "created_at": "2026-12-04T02:35:36.677Z",
-   "updated_at": "2026-12-04T02:35:36.677Z"
+   "created_at": "2026-12-04T02:50:07.522Z",
+   "updated_at": "2026-12-04T02:50:07.522Z"
   },
   {
    "id": 11,
@@ -186,8 +186,8 @@ export default {
    "is_available": 1,
    "image_url": null,
    "sort_order": 11,
-   "created_at": "2026-12-04T02:35:36.677Z",
-   "updated_at": "2026-12-04T02:35:36.677Z"
+   "created_at": "2026-12-04T02:50:07.522Z",
+   "updated_at": "2026-12-04T02:50:07.522Z"
   },
   {
    "id": 12,
@@ -201,8 +201,8 @@ export default {
    "is_available": 1,
    "image_url": null,
    "sort_order": 12,
-   "created_at": "2026-12-04T02:35:36.677Z",
-   "updated_at": "2026-12-04T02:35:36.677Z"
+   "created_at": "2026-12-04T02:50:07.522Z",
+   "updated_at": "2026-12-04T02:50:07.522Z"
   },
   {
    "id": 13,
@@ -216,8 +216,8 @@ export default {
    "is_available": 1,
    "image_url": null,
    "sort_order": 13,
-   "created_at": "2026-12-04T02:35:36.677Z",
-   "updated_at": "2026-12-04T02:35:36.677Z"
+   "created_at": "2026-12-04T02:50:07.522Z",
+   "updated_at": "2026-12-04T02:50:07.522Z"
   },
   {
    "id": 14,
@@ -231,8 +231,8 @@ export default {
    "is_available": 1,
    "image_url": null,
    "sort_order": 14,
-   "created_at": "2026-12-04T02:35:36.677Z",
-   "updated_at": "2026-12-04T02:35:36.677Z"
+   "created_at": "2026-12-04T02:50:07.522Z",
+   "updated_at": "2026-12-04T02:50:07.522Z"
   },
   {
    "id": 15,
@@ -246,8 +246,8 @@ export default {
    "is_available": 1,
    "image_url": null,
    "sort_order": 15,
-   "created_at": "2026-12-04T02:35:36.677Z",
-   "updated_at": "2026-12-04T02:35:36.677Z"
+   "created_at": "2026-12-04T02:50:07.522Z",
+   "updated_at": "2026-12-04T02:50:07.522Z"
   },
   {
    "id": 16,
@@ -261,8 +261,8 @@ export default {
    "is_available": 1,
    "image_url": null,
    "sort_order": 16,
-   "created_at": "2026-12-04T02:35:36.677Z",
-   "updated_at": "2026-12-04T02:35:36.677Z"
+   "created_at": "2026-12-04T02:50:07.522Z",
+   "updated_at": "2026-12-04T02:50:07.522Z"
   },
   {
    "id": 17,
@@ -276,8 +276,8 @@ export default {
    "is_available": 1,
    "image_url": null,
    "sort_order": 17,
-   "created_at": "2026-12-04T02:35:36.677Z",
-   "updated_at": "2026-12-04T02:35:36.677Z"
+   "created_at": "2026-12-04T02:50:07.522Z",
+   "updated_at": "2026-12-04T02:50:07.522Z"
   }
  ],
  "groups": [

@@ -90,6 +90,8 @@ a { color: inherit; }
 /* Contacto y pie */
 .contact { text-align: center; display: grid; justify-items: center; gap: 14px; }
 .contact p { font: 800 clamp(22px, 3vw, 30px)/1.2 var(--cond); }
+.contact p a { color: var(--blanco); text-underline-offset: 4px; overflow-wrap: anywhere; white-space: nowrap; }
+.contact p a[href^="mailto"] { white-space: normal; }
 .foot { background: var(--tinta); color: #C9BFAE; font-size: 14px; padding: 26px 0; }
 
 @media (max-width: 900px) {
