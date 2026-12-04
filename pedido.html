@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <script src="js/demo-flag.js"></script>
+  <link rel="stylesheet" href="css/demo.css">
+  <script type="module" src="js/demo-bar.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Tacos Los Gordos</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#4C83DA">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="stylesheet" href="fonts/fonts.css">
+  <link rel="stylesheet" href="css/site.css">
+  <script type="module" src="js/pedido.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="topbar-brand" href="index.html" aria-label="Tacos Los Gordos">
+      <img src="img/logo-256.webp" alt="" width="40" height="40">
+      <span>Tacos Los Gordos</span>
+    </a>
+    <nav class="topbar-nav">
+      <button type="button" class="lang" id="lang-switch" data-i18n="nav.switch" data-i18n-attr="aria-label:nav.switchLabel">Español</button>
+    </nav>
+  </header>
+
+  <main class="order-page">
+    <article class="ticket" id="ticket" aria-live="polite">
+      <p class="hint" data-i18n="order.pending">Confirming your payment…</p>
+    </article>
+  </main>
+</body>
+</html>

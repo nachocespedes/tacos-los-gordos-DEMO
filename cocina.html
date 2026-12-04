@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <script src="js/demo-flag.js"></script>
+  <link rel="stylesheet" href="css/demo.css">
+  <script type="module" src="js/demo-bar.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cocina · Tacos Los Gordos</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#1F2A44">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="stylesheet" href="fonts/fonts.css">
+  <link rel="stylesheet" href="css/panel.css">
+  <script type="module" src="js/cocina.js"></script>
+</head>
+<body class="kitchen-page">
+  <header class="ptop">
+    <a class="ptop-brand" href="cocina.html"><img src="img/logo-256.webp" alt="" width="36" height="36"><span data-pt="panel.kitchen">Cocina</span></a>
+    <nav class="ptop-nav">
+      <button type="button" class="pill" id="accepting" hidden></button>
+      <button type="button" class="pill" id="sound" data-pt="k.sound">Activar sonido</button>
+      <a href="admin.html" data-pt="panel.admin">Panel</a>
+      <button type="button" class="link-btn" id="lang-switch" data-pt="panel.switch">English</button>
+      <button type="button" class="link-btn" id="logout" data-pt="panel.logout">Salir</button>
+    </nav>
+  </header>
+
+  <p class="offline" id="offline" role="status" hidden data-pt="panel.offline"></p>
+
+  <main class="board" id="board" aria-live="polite">
+    <section class="col" data-status="paid"><h2><span data-pt="k.col.paid">Nuevos</span> <span class="count"></span></h2><div class="col-list"></div></section>
+    <section class="col" data-status="preparing"><h2><span data-pt="k.col.preparing">En el comal</span> <span class="count"></span></h2><div class="col-list"></div></section>
+    <section class="col" data-status="ready"><h2><span data-pt="k.col.ready">Listos para recoger</span> <span class="count"></span></h2><div class="col-list"></div></section>
+  </main>
+  <p class="board-foot" id="completed"></p>
+
+  <div class="toast" id="toast" role="status" aria-live="assertive"></div>
+</body>
+</html>

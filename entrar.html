@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <script src="js/demo-flag.js"></script>
+  <link rel="stylesheet" href="css/demo.css">
+  <script type="module" src="js/demo-bar.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Entrar · Tacos Los Gordos</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#1F2A44">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="stylesheet" href="fonts/fonts.css">
+  <link rel="stylesheet" href="css/panel.css">
+  <script type="module" src="js/entrar.js"></script>
+</head>
+<body class="login-page">
+  <main class="login-card">
+    <img src="img/logo-256.webp" alt="Tacos Los Gordos" width="120" height="120">
+    <h1 data-pt="login.title">Entrar al panel</h1>
+    <p class="muted" data-pt="login.lead">Solo para el equipo de Tacos Los Gordos.</p>
+    <form id="login" novalidate>
+      <div class="field"><label for="email" data-pt="login.email">Correo</label><input id="email" type="email" autocomplete="username" required></div>
+      <div class="field"><label for="password" data-pt="login.password">Contraseña</label><input id="password" type="password" autocomplete="current-password" required></div>
+      <p class="form-error" id="login-error" role="alert" hidden></p>
+      <button type="submit" class="btn btn-primary btn-block" data-pt="login.submit">Entrar</button>
+    </form>
+    <button type="button" class="link-btn" id="lang-switch" data-pt="panel.switch">English</button>
+  </main>
+</body>
+</html>

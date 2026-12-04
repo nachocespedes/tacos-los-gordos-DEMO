@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex, nofollow">
+  <script src="js/demo-flag.js"></script>
+  <link rel="stylesheet" href="css/demo.css">
+  <script type="module" src="js/demo-bar.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Tacos Los Gordos | Street tacos in Ogden, UT</title>
+  <meta name="description" content="Tacos callejeros en 3233 Washington Blvd, Ogden. Pide en línea y recoge. Street tacos in Ogden, Utah: order online for pickup.">
+  <meta name="theme-color" content="#4C83DA">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <meta property="og:title" content="Tacos Los Gordos · Ogden, UT">
+  <meta property="og:description" content="Los mejores tacos callejeros. Pide en línea y recoge en 3233 Washington Blvd.">
+  <meta property="og:image" content="img/og.jpg">
+  <meta property="og:type" content="restaurant">
+  <link rel="preload" href="fonts/alfa-slab-one-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/barlow-condensed-800.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="fonts/fonts.css">
+  <link rel="stylesheet" href="css/site.css">
+  <script type="module" src="js/home.js"></script>
+</head>
+<body>
+  <a class="skip" href="#carta" data-i18n="hero.menu">See the menu</a>
+
+  <header class="topbar">
+    <a class="topbar-brand" href="index.html" aria-label="Tacos Los Gordos">
+      <img src="img/logo-256.webp" alt="" width="40" height="40">
+      <span>Tacos Los Gordos</span>
+    </a>
+    <nav class="topbar-nav">
+      <a href="#carta" data-i18n="nav.menu">Menu</a>
+      <a href="#llegar" data-i18n="nav.visit">Find us</a>
+      <button type="button" class="lang" id="lang-switch" data-i18n="nav.switch" data-i18n-attr="aria-label:nav.switchLabel">Español</button>
+      <button type="button" class="cart-btn" id="cart-open" aria-haspopup="dialog">
+        <span data-i18n="nav.cart">Basket</span> <span class="cart-count" id="cart-count">0</span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ EL CARTEL ============ -->
+    <section class="hero">
+      <svg class="mountains" viewBox="0 0 1440 260" preserveAspectRatio="none" aria-hidden="true">
+        <path class="far" d="M0 260V150l90-60 70 40 120-96 80 70 90-40 110 92 130-120 100 80 90-50 120 88 100-64 120 70 110-58 110 66v152z"/>
+        <path class="snow" d="M280 34l-38 30 30-6 20 14 22-12 26 8zM620 46l-42 38 32-10 22 16 26-14 30 10zM960 72l-34 28 26-6 20 12 22-10 24 6z"/>
+        <path class="near" d="M0 260V196l120-34 140 40 150-46 160 52 180-40 170 46 160-38 170 42 190-30v112z"/>
+      </svg>
+
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="hero-title" data-i18n="hero.title">Street tacos on Washington Blvd</p>
+          <p class="hero-lead" data-i18n="hero.lead">Order online, pay by card and follow your order until it’s ready for pickup.</p>
+          <p class="status" id="status" hidden></p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#carta" data-i18n="hero.cta">Order for pickup</a>
+          </div>
+          <p class="hero-address">3233 Washington Blvd, Ogden, UT</p>
+        </div>
+
+        <div class="sign">
+          <img class="sign-mascot" src="img/logo-512.webp" alt="" width="512" height="512">
+          <div class="sign-panel">
+            <h1 class="sign-name">Tacos<br>Los Gordos</h1>
+            <p class="sign-tagline">Authentic Street Tacos</p>
+          </div>
+          <div class="sign-marquee">
+            <div class="bulbs bulbs-top" aria-hidden="true"></div>
+            <p lang="es">El amor puede esperar, los tacos no porque se enfrían</p>
+            <p lang="en" class="sign-marquee-en">Love can wait, but tacos can’t, because they’ll get cold</p>
+            <div class="bulbs bulbs-bottom" aria-hidden="true"></div>
+          </div>
+          <div class="sign-pole" aria-hidden="true"></div>
+        </div>
+      </div>
+      <div class="curb" aria-hidden="true"></div>
+    </section>
+
+    <!-- ============ LA CARTA ============ -->
+    <section class="carta" id="carta" aria-labelledby="carta-title">
+      <div class="carta-inner">
+        <h2 class="carta-title" id="carta-title" data-i18n="menu.title">Our menu</h2>
+        <p class="carta-tax" id="carta-tax"></p>
+        <nav class="carta-tabs" id="carta-tabs" aria-label="Categorías"></nav>
+        <div id="menu" aria-live="polite"><p class="carta-msg" data-i18n="menu.loading">Loading the menu…</p></div>
+      </div>
+    </section>
+
+    <!-- ============ CÓMO LLEGAR ============ -->
+    <section class="visit" id="llegar" aria-labelledby="visit-title">
+      <div class="visit-inner">
+        <div>
+          <h2 id="visit-title" data-i18n="visit.title">Find us</h2>
+          <p class="visit-address">3233 Washington Blvd<br>Ogden, UT 84401</p>
+          <p data-i18n="visit.pickup">Online orders are for pickup at the restaurant.</p>
+          <div class="visit-actions">
+            <a class="btn btn-primary" href="https://www.google.com/maps/search/?api=1&amp;query=Tacos%20Los%20Gordos%2C%203233%20Washington%20Blvd%2C%20Ogden%2C%20UT%2084401" target="_blank" rel="noopener" data-i18n="visit.maps">Open in Google Maps</a>
+            <a class="btn btn-ghost" href="tel:+13854924955" data-i18n="visit.call">Call (385) 492-4955</a>
+          </div>
+        </div>
+        <div>
+          <h3 data-i18n="visit.hours">Hours</h3>
+          <div id="hours"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="tiles" aria-hidden="true"></div>
+    <div class="footer-inner">
+      <img src="img/logo-256.webp" alt="" width="72" height="72">
+      <p class="footer-phrase">El amor puede esperar, los tacos no porque se enfrían.</p>
+      <p data-i18n="footer.rights">Tacos Los Gordos · Ogden, Utah</p>
+    </div>
+  </footer>
+
+  <!-- Barra para ver la canasta (celular) -->
+  <button type="button" class="cart-bar" id="cart-bar" hidden>
+    <span data-i18n="cart.view">View basket</span>
+    <span id="cart-bar-summary"></span>
+  </button>
+
+  <!-- Elegir opciones de un platillo -->
+  <dialog class="sheet" id="item-sheet" aria-labelledby="sheet-title">
+    <form method="dialog" class="sheet-form" id="sheet-form" novalidate>
+      <img class="sheet-photo" id="sheet-photo" alt="" width="560" height="350" hidden>
+      <div class="sheet-head">
+        <h2 id="sheet-title"></h2>
+        <button type="button" class="icon-btn" id="sheet-close" data-i18n-attr="aria-label:sheet.close">×</button>
+      </div>
+      <p class="sheet-desc" id="sheet-desc"></p>
+      <div id="sheet-groups"></div>
+      <div class="field">
+        <label for="sheet-notes" data-i18n="sheet.notes">Special requests (optional)</label>
+        <input id="sheet-notes" maxlength="140" data-i18n-attr="placeholder:sheet.notesPh">
+      </div>
+      <div class="sheet-foot">
+        <div class="stepper" role="group" data-i18n-attr="aria-label:sheet.quantity">
+          <button type="button" id="qty-less" data-i18n-attr="aria-label:sheet.less">−</button>
+          <output id="qty" aria-live="polite">1</output>
+          <button type="button" id="qty-more" data-i18n-attr="aria-label:sheet.more">+</button>
+        </div>
+        <button type="submit" class="btn btn-primary btn-grow" id="sheet-add"></button>
+      </div>
+      <p class="form-error" id="sheet-error" role="alert" hidden></p>
+    </form>
+  </dialog>
+
+  <!-- La canasta -->
+  <dialog class="drawer" id="cart" aria-labelledby="cart-title">
+    <div class="drawer-paper" aria-hidden="true"></div>
+    <div class="drawer-head">
+      <h2 id="cart-title" data-i18n="cart.title">Your basket</h2>
+      <button type="button" class="icon-btn" id="cart-close" data-i18n-attr="aria-label:sheet.close">×</button>
+    </div>
+    <div class="drawer-body">
+      <p class="cart-empty" id="cart-empty" data-i18n="cart.empty">Your basket is empty.</p>
+      <ul class="cart-lines" id="cart-lines"></ul>
+      <form id="checkout" class="checkout" novalidate hidden>
+        <fieldset class="tips">
+          <legend data-i18n="cart.tip">Tip</legend>
+          <div class="chips" id="tips"></div>
+        </fieldset>
+        <dl class="totals" id="totals"></dl>
+        <p class="hint" data-i18n="cart.estimate">Your final total is confirmed on the payment page.</p>
+        <h3 data-i18n="cart.yourInfo">Pickup details</h3>
+        <div class="field"><label for="c-name" data-i18n="cart.name">Name</label><input id="c-name" name="name" autocomplete="given-name" required maxlength="80"></div>
+        <div class="field"><label for="c-phone" data-i18n="cart.phone">Phone</label><input id="c-phone" name="phone" type="tel" autocomplete="tel" required maxlength="20"></div>
+        <div class="field"><label for="c-email" data-i18n="cart.email">Email</label><input id="c-email" name="email" type="email" autocomplete="email" maxlength="120"></div>
+        <div class="field"><label for="c-notes" data-i18n="cart.notes">Notes</label><textarea id="c-notes" name="notes" rows="2" maxlength="300"></textarea></div>
+        <p class="form-error" id="checkout-error" role="alert" hidden></p>
+        <button type="submit" class="btn btn-primary btn-block" id="pay"></button>
+        <p class="hint" data-i18n="cart.payNote">You’ll pay by card on Stripe’s secure page.</p>
+      </form>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

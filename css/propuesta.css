@@ -1,0 +1,105 @@
+/* Página de propuesta (solo en la demo). Mismos colores y letras que el sitio. */
+:root {
+  --rojo: #D20B13; --rojo-oscuro: #8E0710; --cielo: #4C83DA; --crema: #F6E4A6; --crema-borde: #E2B93B;
+  --amarillo: #FEEE3E; --pizarra: #22201D; --tiza: #F1EADB; --azul-cartel: #1F2A44; --tinta: #1A1512;
+  --gris: #5B524A; --blanco: #FFFFFF;
+  --display: 'Alfa Slab One', Georgia, serif;
+  --cond: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+  --body: Barlow, system-ui, sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; font: 17px/1.55 var(--body); color: var(--tinta); background: var(--blanco); -webkit-font-smoothing: antialiased; }
+h1, h2, h3, p, ul, ol, figure { margin: 0; }
+img { max-width: 100%; height: auto; display: block; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--azul-cartel); outline-offset: 3px; border-radius: 4px; }
+.wrap { width: min(1120px, 100% - 40px); margin-inline: auto; }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 10px 24px;
+  font: 800 21px/1.1 var(--cond); text-decoration: none; border-radius: 10px; }
+.btn-primary { background: var(--rojo); color: var(--blanco); box-shadow: 0 4px 0 var(--rojo-oscuro); }
+.btn-light { background: var(--blanco); color: var(--tinta); box-shadow: 0 4px 0 rgba(0,0,0,.25); }
+.btn:active { transform: translateY(3px); box-shadow: none; }
+
+/* Portada */
+.hero { background: var(--cielo); color: var(--blanco); padding: clamp(36px, 6vw, 72px) 0 clamp(40px, 6vw, 80px); }
+.hero-grid { display: grid; grid-template-columns: 1fr auto; gap: clamp(28px, 5vw, 64px); align-items: center; }
+.kicker { display: inline-block; background: var(--amarillo); color: var(--tinta); font: 700 15px/1.2 var(--body);
+  padding: 4px 12px; border-radius: 999px; margin-bottom: 18px; }
+.hero h1 { font: 400 clamp(34px, 5vw, 56px)/1.05 var(--display); margin-bottom: 20px; text-wrap: balance;
+  text-shadow: 0 3px 0 var(--azul-cartel); }
+.lead { font-size: 19px; max-width: 60ch; margin-bottom: 14px; }
+.cta-row { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 26px; }
+.phone { width: 300px; border: 10px solid var(--tinta); border-radius: 34px; overflow: hidden; background: var(--tinta);
+  box-shadow: 10px 12px 0 var(--azul-cartel); transform: rotate(2deg); }
+.phone img { border-radius: 24px; }
+
+/* Secciones */
+.band { padding: clamp(44px, 7vw, 84px) 0; }
+.band h2 { font: 400 clamp(28px, 4vw, 40px)/1.1 var(--display); color: var(--rojo); margin-bottom: 12px; }
+.sub { color: var(--gris); font-size: 19px; max-width: 70ch; margin-bottom: 30px; }
+.band-cream { background: var(--crema); }
+.band-dark { background: var(--pizarra); color: var(--tiza); }
+.band-dark h2 { color: var(--amarillo); }
+.band-dark .sub { color: #C9BFAE; }
+.band-red { background: var(--rojo); color: var(--blanco); }
+.band-red h2 { color: var(--blanco); }
+
+/* Recorrido */
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.card { border: 2px solid var(--tinta); border-radius: 14px; overflow: hidden; background: var(--blanco);
+  box-shadow: 6px 6px 0 var(--tinta); display: flex; flex-direction: column; }
+.card img { aspect-ratio: 64 / 42; object-fit: cover; object-position: top; border-bottom: 2px solid var(--tinta); }
+.card-body { padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+.step { font: 700 14px/1 var(--body); text-transform: uppercase; letter-spacing: .06em; color: var(--gris); }
+.card h3 { font: 800 28px/1.05 var(--cond); }
+.card p { color: #3A3530; }
+.more { margin-top: auto; padding-top: 6px; font: 800 20px/1 var(--cond); color: var(--rojo); text-underline-offset: 4px; }
+.tip { margin-top: 30px; padding: 16px 20px; border-radius: 12px; font-size: 18px;
+  background: repeating-linear-gradient(-45deg, #FEEE3E 0 14px, #F6DD2C 14px 28px); border: 2px solid var(--tinta); }
+
+/* Beneficios */
+.benefits { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 18px; }
+.benefit { background: var(--blanco); border: 2px solid var(--crema-borde); border-radius: 12px; padding: 18px 20px; }
+.benefit h3 { font: 800 24px/1.1 var(--cond); margin-bottom: 6px; }
+
+/* Stripe */
+.flow { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; counter-reset: none; }
+.flow li { position: relative; border-top: 6px solid var(--azul-cartel); padding-top: 16px; }
+.flow span { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; background: var(--azul-cartel);
+  color: var(--blanco); font: 800 22px/1 var(--cond); margin-bottom: 10px; }
+.flow h3 { font: 800 24px/1.1 var(--cond); margin-bottom: 6px; }
+.facts { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 34px; }
+.fact { background: #EEF3FB; border-left: 6px solid var(--cielo); border-radius: 0 12px 12px 0; padding: 18px 22px; }
+.fact h3 { font: 800 24px/1.1 var(--cond); margin-bottom: 6px; }
+.small { display: block; margin-top: 6px; font-size: 15px; color: var(--gris); }
+
+/* A medida */
+.chips { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 30px; }
+.chips li { border: 2px solid var(--amarillo); color: var(--amarillo); border-radius: 999px; padding: 6px 16px; font: 700 18px/1.2 var(--cond); }
+.directions { margin-top: 20px; }
+.directions img { border-radius: 12px; background: var(--blanco); }
+.directions figcaption { margin-top: 10px; color: #C9BFAE; font-size: 15px; }
+
+/* Pendientes y próximos pasos */
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(28px, 5vw, 60px); }
+.two-col h2 { font-size: clamp(26px, 3vw, 34px); }
+.check, .next { padding-left: 22px; display: grid; gap: 10px; }
+.check li::marker { content: '☐  '; }
+
+/* Contacto y pie */
+.contact { text-align: center; display: grid; justify-items: center; gap: 14px; }
+.contact p { font: 800 clamp(22px, 3vw, 30px)/1.2 var(--cond); }
+.foot { background: var(--tinta); color: #C9BFAE; font-size: 14px; padding: 26px 0; }
+
+@media (max-width: 900px) {
+  .hero-grid { grid-template-columns: 1fr; }
+  .phone { width: min(280px, 80%); margin: 6px auto 0; }
+  .cards, .benefits { grid-template-columns: 1fr; }
+  .flow { grid-template-columns: 1fr 1fr; }
+  .facts, .two-col { grid-template-columns: 1fr; }
+}
+@media (max-width: 520px) {
+  .flow { grid-template-columns: 1fr; }
+  .lead { font-size: 18px; }
+}
